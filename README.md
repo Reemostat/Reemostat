@@ -23,6 +23,5 @@
 
 <br><br>
 
-<sub>Terminal profile inspired by <a href="https://github.com/AVIVASHISHTA29/AVIVASHISHTA29">Avi Vashishta</a>.</sub>
 
 </div>
