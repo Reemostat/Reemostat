@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="420" viewBox="0 0 370 420" role="img" aria-labelledby="title desc">
+<title id="title">portrait.txt</title><desc id="desc">Monochrome ASCII portrait of Rishit Maheshwari</desc>
+<rect x="0.5" y="0.5" width="369" height="419" rx="12" fill="#0d1117" stroke="#26303c"/>
+<g font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace">
+<circle cx="20" cy="22" r="4" fill="#ff5f57"/><circle cx="34" cy="22" r="4" fill="#febc2e"/><circle cx="48" cy="22" r="4" fill="#28c840"/>
+<text x="64" y="26" font-size="10" fill="#8490a0" >portrait.txt</text>
+<path d="M1 44H369" stroke="#26303c"/>
+<defs><clipPath id="row-0"><rect x="26.6" y="70.0" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.120s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-0)">
+<text x="26.6" y="76.0" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                                                                                        </text>
+</g>
+<rect x="26.6" y="70.8" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.120s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.120s" fill="freeze"/></rect>
+<defs><clipPath id="row-1"><rect x="26.6" y="75.55" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.163s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-1)">
+<text x="26.6" y="81.55" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                              .:**ccc+:.                                                </text>
+</g>
+<rect x="26.6" y="76.35" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.163s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.163s" fill="freeze"/></rect>
+<defs><clipPath id="row-2"><rect x="26.6" y="81.1" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.206s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-2)">
+<text x="26.6" y="87.1" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                           .-*#@@@@@@@%s*-`                                             </text>
+</g>
+<rect x="26.6" y="81.89999999999999" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.206s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.206s" fill="freeze"/></rect>
+<defs><clipPath id="row-3"><rect x="26.6" y="86.65" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.249s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-3)">
+<text x="26.6" y="92.65" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                         `=s#%%%%%%%%@@#s##c+.                                          </text>
+</g>
+<rect x="26.6" y="87.45" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.249s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.249s" fill="freeze"/></rect>
+<defs><clipPath id="row-4"><rect x="26.6" y="92.2" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.292s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-4)">
+<text x="26.6" y="98.2" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                       `*###%%%%%%%@%@@%csss#s=                                         </text>
+</g>
+<rect x="26.6" y="93.0" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.292s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.292s" fill="freeze"/></rect>
+<defs><clipPath id="row-5"><rect x="26.6" y="97.75" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.335s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-5)">
+<text x="26.6" y="103.75" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                      .s%##%%%%%###%%@@#cssccs#c:                                       </text>
+</g>
+<rect x="26.6" y="98.55" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.335s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.335s" fill="freeze"/></rect>
+<defs><clipPath id="row-6"><rect x="26.6" y="103.3" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.378s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-6)">
+<text x="26.6" y="109.3" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                      c%#%%#%%%%%%#%%%@scccccccss+                                      </text>
+</g>
+<rect x="26.6" y="104.1" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.378s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.378s" fill="freeze"/></rect>
+<defs><clipPath id="row-7"><rect x="26.6" y="108.85" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.421s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-7)">
+<text x="26.6" y="114.85" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                     *%#%%#%%%%%%%####%scccccscccs*.                                    </text>
+</g>
+<rect x="26.6" y="109.64999999999999" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.421s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.421s" fill="freeze"/></rect>
+<defs><clipPath id="row-8"><rect x="26.6" y="114.4" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.464s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-8)">
+<text x="26.6" y="120.4" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                    =#*#%%%%##ssc**++=+++++++**cccs*`                                   </text>
+</g>
+<rect x="26.6" y="115.2" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.464s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.464s" fill="freeze"/></rect>
+<defs><clipPath id="row-9"><rect x="26.6" y="119.94999999999999" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.507s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-9)">
+<text x="26.6" y="125.95" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                   -#+*ssscc***++======+=======++++**`                                  </text>
+</g>
+<rect x="26.6" y="120.74999999999999" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.507s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.507s" fill="freeze"/></rect>
+<defs><clipPath id="row-10"><rect x="26.6" y="125.5" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.550s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-10)">
+<text x="26.6" y="131.5" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  `#c=+++++++=====++*csc++++======+++=.                                 </text>
+</g>
+<rect x="26.6" y="126.3" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.550s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.550s" fill="freeze"/></rect>
+<defs><clipPath id="row-11"><rect x="26.6" y="131.05" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.593s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-11)">
+<text x="26.6" y="137.05" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 .+==+==-===---=+*css#s*scc#c*+===++++=                                 </text>
+</g>
+<rect x="26.6" y="131.85000000000002" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.593s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.593s" fill="freeze"/></rect>
+<defs><clipPath id="row-12"><rect x="26.6" y="136.6" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.636s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-12)">
+<text x="26.6" y="142.6" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                .++==++**+==--=+cssscs#**ccs#sss**==+++-                                </text>
+</g>
+<rect x="26.6" y="137.4" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.636s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.636s" fill="freeze"/></rect>
+<defs><clipPath id="row-13"><rect x="26.6" y="142.14999999999998" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.679s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-13)">
+<text x="26.6" y="148.15" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">               .+*cscsc******+*cccccs##c*ss##s*s*cc+=+++`                               </text>
+</g>
+<rect x="26.6" y="142.95" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.679s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.679s" fill="freeze"/></rect>
+<defs><clipPath id="row-14"><rect x="26.6" y="147.7" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.722s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-14)">
+<text x="26.6" y="153.7" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">               `ccsccscccsccc*++*cs##sss*css#c+c*-csc+=++.                              </text>
+</g>
+<rect x="26.6" y="148.5" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.722s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.722s" fill="freeze"/></rect>
+<defs><clipPath id="row-15"><rect x="26.6" y="153.25" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.765s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-15)">
+<text x="26.6" y="159.25" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">               -ssccsssscccc*+==+cssss##cc#s#c+**:+scc*=+-                              </text>
+</g>
+<rect x="26.6" y="154.05" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.765s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.765s" fill="freeze"/></rect>
+<defs><clipPath id="row-16"><rect x="26.6" y="158.8" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.808s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-16)">
+<text x="26.6" y="164.8" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">               =sc#sccccsscc**cc***cccs##c*#%sc*+-=cscsc++`                             </text>
+</g>
+<rect x="26.6" y="159.60000000000002" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.808s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.808s" fill="freeze"/></rect>
+<defs><clipPath id="row-17"><rect x="26.6" y="164.35" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.851s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-17)">
+<text x="26.6" y="170.35" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">              `#ss#sccsc**c+++css####scs#sc####s*=-+**c**+-                             </text>
+</g>
+<rect x="26.6" y="165.15" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.851s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.851s" fill="freeze"/></rect>
+<defs><clipPath id="row-18"><rect x="26.6" y="169.89999999999998" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.894s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-18)">
+<text x="26.6" y="175.9" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">             `s%####scc+*cc**cs*+*+ccsss#scs##c+=--==+*+*++.                            </text>
+</g>
+<rect x="26.6" y="170.7" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.894s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.894s" fill="freeze"/></rect>
+<defs><clipPath id="row-19"><rect x="26.6" y="175.45" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.937s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-19)">
+<text x="26.6" y="181.45" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">            .#@s=-##cscccsscsc*=-==++*sc*+==+*+=--:==+*=+++:                            </text>
+</g>
+<rect x="26.6" y="176.25" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.937s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.937s" fill="freeze"/></rect>
+<defs><clipPath id="row-20"><rect x="26.6" y="181.0" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="0.980s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-20)">
+<text x="26.6" y="187.0" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">            :c=.  s#####ssssc**+-:-==-=+=--:::-====-==+===+:                            </text>
+</g>
+<rect x="26.6" y="181.8" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="0.980s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="0.980s" fill="freeze"/></rect>
+<defs><clipPath id="row-21"><rect x="26.6" y="186.55" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.023s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-21)">
+<text x="26.6" y="192.55" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 -%s****+==c##s*-```:--++=-::..`::-::--==++:                            </text>
+</g>
+<rect x="26.6" y="187.35000000000002" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.023s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.023s" fill="freeze"/></rect>
+<defs><clipPath id="row-22"><rect x="26.6" y="192.1" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.066s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-22)">
+<text x="26.6" y="198.1" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 c%*=++=--:*##s=:`...-+*++**=:`:``::::-+***:                            </text>
+</g>
+<rect x="26.6" y="192.9" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.066s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.066s" fill="freeze"/></rect>
+<defs><clipPath id="row-23"><rect x="26.6" y="197.64999999999998" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.109s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-23)">
+<text x="26.6" y="203.65" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 c%=+c**c##ss#=:`..``-+++=+c*----:````:=***`                            </text>
+</g>
+<rect x="26.6" y="198.45" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.109s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.109s" fill="freeze"/></rect>
+<defs><clipPath id="row-24"><rect x="26.6" y="203.2" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.152s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-24)">
+<text x="26.6" y="209.2" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 cs-++***css#*:``. .``:-==--:`````....:-**+`                            </text>
+</g>
+<rect x="26.6" y="204.0" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.152s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.152s" fill="freeze"/></rect>
+<defs><clipPath id="row-25"><rect x="26.6" y="208.75" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.195s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-25)">
+<text x="26.6" y="214.75" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 +c===++**cc*=:`..  ..``:--::``.......`-+-..:.                          </text>
+</g>
+<rect x="26.6" y="209.55" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.195s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.195s" fill="freeze"/></rect>
+<defs><clipPath id="row-26"><rect x="26.6" y="214.29999999999998" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.238s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-26)">
+<text x="26.6" y="220.3" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                .**====+++**+=:`........``::``........`-+. .``                          </text>
+</g>
+<rect x="26.6" y="215.1" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.238s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.238s" fill="freeze"/></rect>
+<defs><clipPath id="row-27"><rect x="26.6" y="219.85" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.281s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-27)">
+<text x="26.6" y="225.85" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                .cc-===++++*+-`.   ...`...````.   ..```-=`  `.                          </text>
+</g>
+<rect x="26.6" y="220.65" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.281s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.281s" fill="freeze"/></rect>
+<defs><clipPath id="row-28"><rect x="26.6" y="225.4" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.324s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-28)">
+<text x="26.6" y="231.4" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 +s====++++++=`. .`.  ::`.....    ..```-=`. `.                          </text>
+</g>
+<rect x="26.6" y="226.20000000000002" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.324s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.324s" fill="freeze"/></rect>
+<defs><clipPath id="row-29"><rect x="26.6" y="230.95" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.367s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-29)">
+<text x="26.6" y="236.95" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 .c+===+++**cc-```+*-.`-:`...     ...``-=`:.-                           </text>
+</g>
+<rect x="26.6" y="231.75" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.367s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.367s" fill="freeze"/></rect>
+<defs><clipPath id="row-30"><rect x="26.6" y="236.5" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.410s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-30)">
+<text x="26.6" y="242.5" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  :+====+++*cc+=:```:```::..     ...```--`.`-                           </text>
+</g>
+<rect x="26.6" y="237.3" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.410s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.410s" fill="freeze"/></rect>
+<defs><clipPath id="row-31"><rect x="26.6" y="242.04999999999998" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.453s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-31)">
+<text x="26.6" y="248.05" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 `*+====-=++**=::-:`...````.    ....```:.  =`                           </text>
+</g>
+<rect x="26.6" y="242.85" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.453s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.453s" fill="freeze"/></rect>
+<defs><clipPath id="row-32"><rect x="26.6" y="247.6" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.496s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-32)">
+<text x="26.6" y="253.6" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 .+=+====+++c*-:-=:```````..   .. ....`.  `-                            </text>
+</g>
+<rect x="26.6" y="248.4" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.496s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.496s" fill="freeze"/></rect>
+<defs><clipPath id="row-33"><rect x="26.6" y="253.14999999999998" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.539s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-33)">
+<text x="26.6" y="259.15" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  =+++++++*c*=-:--:`..````..  ........:-`.`       .:.                   </text>
+</g>
+<rect x="26.6" y="253.95" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.539s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.539s" fill="freeze"/></rect>
+<defs><clipPath id="row-34"><rect x="26.6" y="258.7" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.582s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-34)">
+<text x="26.6" y="264.7" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  -+++++*****+==:--::`.```..  .......`..`.      :+*==.                  </text>
+</g>
+<rect x="26.6" y="259.5" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.582s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.582s" fill="freeze"/></rect>
+<defs><clipPath id="row-35"><rect x="26.6" y="264.25" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.625s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-35)">
+<text x="26.6" y="270.25" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  :=+++++++c*===---===-=-:...........:`       .*sc=:--                  </text>
+</g>
+<rect x="26.6" y="265.05" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.625s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.625s" fill="freeze"/></rect>
+<defs><clipPath id="row-36"><rect x="26.6" y="269.79999999999995" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.668s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-36)">
+<text x="26.6" y="275.8" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  .==+++++**+-::--::::::::`..........-.      -*c*=-:::                  </text>
+</g>
+<rect x="26.6" y="270.59999999999997" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.668s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.668s" fill="freeze"/></rect>
+<defs><clipPath id="row-37"><rect x="26.6" y="275.35" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.711s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-37)">
+<text x="26.6" y="281.35" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                   +++++*++**=-::::``....```.........c-    -cc***+-:`:.                 </text>
+</g>
+<rect x="26.6" y="276.15000000000003" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.711s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.711s" fill="freeze"/></rect>
+<defs><clipPath id="row-38"><rect x="26.6" y="280.9" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.754s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-38)">
+<text x="26.6" y="286.9" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                  .+==++c*+++=::--:``....````......`:s%. -c#c*c*+-:``::                 </text>
+</g>
+<rect x="26.6" y="281.7" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.754s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.754s" fill="freeze"/></rect>
+<defs><clipPath id="row-39"><rect x="26.6" y="286.45" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.797s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-39)">
+<text x="26.6" y="292.45" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">                 .-**cc*c**+-::``````...```.......`-=s@ss@s++*+=-:````*                 </text>
+</g>
+<rect x="26.6" y="287.25" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.797s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.797s" fill="freeze"/></rect>
+<defs><clipPath id="row-40"><rect x="26.6" y="292.0" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.840s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-40)">
+<text x="26.6" y="298.0" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">         `:===+++s#####c***+=-:```...............:=++s%%%s***+*+`:````c:                </text>
+</g>
+<rect x="26.6" y="292.8" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.840s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.840s" fill="freeze"/></rect>
+<defs><clipPath id="row-41"><rect x="26.6" y="297.54999999999995" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.883s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-41)">
+<text x="26.6" y="303.55" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">   .`=*s#%@@#css########***++=:````.........`...-+++cs#%%cs*+*cs=```.-##+.              </text>
+</g>
+<rect x="26.6" y="298.34999999999997" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.883s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.883s" fill="freeze"/></rect>
+<defs><clipPath id="row-42"><rect x="26.6" y="303.1" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.926s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-42)">
+<text x="26.6" y="309.1" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">.+c#%%%%%#scc#ssss#####%#c*+=-:``:`..........`-+***cs##s***+-=-=-```.=#%@#-             </text>
+</g>
+<rect x="26.6" y="303.90000000000003" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.926s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.926s" fill="freeze"/></rect>
+<defs><clipPath id="row-43"><rect x="26.6" y="308.65" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="1.969s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-43)">
+<text x="26.6" y="314.65" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">:%%%#sss*css##ccs#######%#s*+-:``::`......`:=*sc**cs#sc++**+-::`.``.`css%@%s+`          </text>
+</g>
+<rect x="26.6" y="309.45" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="1.969s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="1.969s" fill="freeze"/></rect>
+<defs><clipPath id="row-44"><rect x="26.6" y="314.2" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.012s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-44)">
+<text x="26.6" y="320.2" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">:@@@%scccsss#sss##s#######%%s*=::---::-===+csc**ccs#c++*+=cc:`:````.=ssss#%%%%-:`       </text>
+</g>
+<rect x="26.6" y="315.0" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.012s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.012s" fill="freeze"/></rect>
+<defs><clipPath id="row-45"><rect x="26.6" y="319.75" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.055s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-45)">
+<text x="26.6" y="325.75" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">:@@#c*cscsssscsssss########%#++++****cssccccc*ccss#c*ccc*=:s+``````:c*#ss#####+s#-``.   </text>
+</g>
+<rect x="26.6" y="320.55" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.055s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.055s" fill="freeze"/></rect>
+<defs><clipPath id="row-46"><rect x="26.6" y="325.29999999999995" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.098s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-46)">
+<text x="26.6" y="331.3" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`##**ssscccccsssssss#######%%+=+++*******ccccccss#scs#scs--+=.`...`*scs#*####ss##*--::` </text>
+</g>
+<rect x="26.6" y="326.09999999999997" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.098s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.098s" fill="freeze"/></rect>
+<defs><clipPath id="row-47"><rect x="26.6" y="330.84999999999997" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.141s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-47)">
+<text x="26.6" y="336.85" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`c*cssscccccccssssssss#####%#*===++++*******ccssssscss#s*`:=`.`..`=ss###s##sc**sssc+=-` </text>
+</g>
+<rect x="26.6" y="331.65" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.141s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.141s" fill="freeze"/></rect>
+<defs><clipPath id="row-48"><rect x="26.6" y="336.4" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.184s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-48)">
+<text x="26.6" y="342.4" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`cc#scssccccccssssssss#####%cs=======++*****ccssssss#%ss*````..``=s######scccs##sssc*+- </text>
+</g>
+<rect x="26.6" y="337.2" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.184s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.184s" fill="freeze"/></rect>
+<defs><clipPath id="row-49"><rect x="26.6" y="341.95" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.227s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-49)">
+<text x="26.6" y="347.95" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`css#sscccssssssssssss####%%ccs+====++******ccssss###scc*``````:-c############scccsc**+ </text>
+</g>
+<rect x="26.6" y="342.75" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.227s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.227s" fill="freeze"/></rect>
+<defs><clipPath id="row-50"><rect x="26.6" y="347.5" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.270s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-50)">
+<text x="26.6" y="353.5" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`css###ssccccsssssssss#####%**#c++++********ccccs##scccc=`::::--*###########c*cccs#ssc+ </text>
+</g>
+<rect x="26.6" y="348.3" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.270s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.270s" fill="freeze"/></rect>
+<defs><clipPath id="row-51"><rect x="26.6" y="353.05" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.313s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-51)">
+<text x="26.6" y="359.05" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`ssssss####ssssssscssss##s#%c=s#**++++**+++*ccccssscsss*:.:::-=*##########sscs######sc+ </text>
+</g>
+<rect x="26.6" y="353.85" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.313s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.313s" fill="freeze"/></rect>
+<defs><clipPath id="row-52"><rect x="26.6" y="358.59999999999997" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.356s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-52)">
+<text x="26.6" y="364.6" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`ssssssss#%%%##ssccss##sss##%c*#s**++++++++ccc*s%ssssc+::-`:-=s##########sss#######c**+ </text>
+</g>
+<rect x="26.6" y="359.4" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.356s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.356s" fill="freeze"/></rect>
+<defs><clipPath id="row-53"><rect x="26.6" y="364.15" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.399s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-53)">
+<text x="26.6" y="370.15" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`scccccsss##%%%%#sccssssss##%%s*sscc*+++=++****s#ssss=::`::-*#%########ssss######c+*c*+ </text>
+</g>
+<rect x="26.6" y="364.95" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.399s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.399s" fill="freeze"/></rect>
+<defs><clipPath id="row-54"><rect x="26.6" y="369.7" width="0" height="7"><animate attributeName="width" from="0" to="316.8" dur=".15s" begin="2.442s" fill="freeze"/></rect></clipPath></defs>
+<g clip-path="url(#row-54)">
+<text x="26.6" y="375.7" font-size="6" fill="#d2d9e3" xml:space="preserve" textLength="316.8" lengthAdjust="spacingAndGlyphs">`ccccccccss####%%%csssssss##%%%c*ssss*====+**+*css##=::::-+s%%####ss#sssss#####s**c#s*= </text>
+</g>
+<rect x="26.6" y="370.5" width="3.6" height="5.5" fill="#7ee787" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.01;1" dur=".15s" begin="2.442s" fill="freeze"/><animate attributeName="x" from="26.6" to="343.40000000000003" dur=".15s" begin="2.442s" fill="freeze"/></rect>
+<text x="24" y="397" font-size="10" fill="#8490a0" >[ portrait rendered as text ]</text>
+</g></svg>

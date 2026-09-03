@@ -1,74 +1,28 @@
-# 👋 Hi, I’m Rishit Maheshwari
+<div align="center">
 
-🚀 **AI & Systems Builder | Reinforcement Learning | ML Engineering | Backend Engineering**
+<h3><code>reemostat@github ~ $ ./contributions.sh</code></h3>
+<img src="./contrib-heatmap.svg" width="860" alt="Reemostat's contribution calendar and streaks" />
 
-I build intelligent, execution-grounded systems that don’t just generate outputs — they learn, optimize, and improve through feedback.
+<br><br>
 
-My work sits at the intersection of Reinforcement Learning, LLM systems, backend engineering, and scalable ML infrastructure.
+<h3><code>reemostat@github ~ $ whoami</code></h3>
+<table>
+  <tr>
+    <td valign="top"><img src="./rishit-ascii.svg" width="370" alt="ASCII identity artwork for Rishit Maheshwari" /></td>
+    <td valign="top"><img src="./info-card.svg" width="490" alt="Rishit Maheshwari — MS Data Science at NYU; ML, reinforcement learning, and quantitative research" /></td>
+  </tr>
+</table>
 
----
+<br>
 
-## 💼 Experience
+<code>learning systems. building agents. exploring markets.</code>
 
-### Software Development Intern – Zipbooks
-- Built scalable backend systems using FastAPI & PostgreSQL  
-- Reduced database load by 30% using microservices, Redis caching & indexing  
-- Optimized concurrency & query performance, cutting API latency by 35%  
-- Scaled distributed systems to handle 50K+ concurrent requests  
+<br><br>
 
-### AI/ML Intern – Zipbooks
-- Engineered OCR pipelines improving document processing efficiency  
-- Optimized LLM pipelines with prompt tuning & model improvements  
-- Deployed scalable ML services with FastAPI on AWS  
-- Reduced inference latency through pipeline optimization  
+<a href="https://github.com/Reemostat?tab=repositories">[ explore repositories ]</a>
 
-### Research Assistant
-- Built multimodal ML models (Transformers, CNN-LSTM architectures)  
-- Improved F1-score & model accuracy through ablations and tuning  
-- Conducted experiments on large-scale datasets with PyTorch  
+<br><br>
 
----
+<sub>Terminal profile inspired by <a href="https://github.com/AVIVASHISHTA29/AVIVASHISHTA29">Avi Vashishta</a>.</sub>
 
-## 🛠 Skills
-
-### Programming
-`Python` • `C++` • `SQL` • `JavaScript` • `R`
-
-### Machine Learning & AI
-`PyTorch` • `TensorFlow` • `Scikit-learn`  
-`Reinforcement Learning (PPO, Policy Gradient)`  
-`Transformers` • `LLMs` • `CNNs` • `LSTMs`  
-`LLM Fine-Tuning (LoRA, PEFT)`
-
-### Data Engineering & Systems
-`FastAPI` • `Flask` • `Docker` • `Kubernetes`  
-`Snowflake` • `PySpark` • `Hadoop`  
-`MLflow` • `CI/CD` • `ETL Pipelines`
-
-### Explainability & Visualization
-`SHAP` • `LIME` • `Grad-CAM`  
-`Power BI` • `Matplotlib` • `Seaborn` • `Plotly`
-
----
-
-## 🔥 Beyond Code
-
-- 🏁 Formula 1 enthusiast — fascinated by engineering, data, and race strategy  
-- ⚽ Football fan — enjoy tactical depth and team dynamics  
-- 🎧 Love exploring different music genres  
-- 📚 Active reader — tech, psychology, performance, and philosophy  
-
----
-
-## 📫 Let’s Connect
-
--🔗 [LinkedIn](https://www.linkedin.com/in/rishitm/)
-
-🌐 [Portfolio](https://rishitdev.vercel.app/#contact)
-
-📧 [Email](mailto:rm7336@nyu.edu)
-
----
-
-✨ I believe great systems are built at the intersection of intelligence, engineering, and curiosity.  
-Always building. Always improving.
+</div>

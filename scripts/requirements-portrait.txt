@@ -1,0 +1,4 @@
+Pillow>=10.4,<13
+# Optional background removal + CLAHE:
+# rembg[cpu]
+# opencv-python-headless

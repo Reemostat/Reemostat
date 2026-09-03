@@ -1,0 +1,16 @@
+{
+  "username": "Reemostat",
+  "name": "Rishit Maheshwari",
+  "tagline": "machine learning / quantitative research",
+  "rows": [
+    ["Now", "MS Data Science @ NYU"],
+    ["Prev", "Quant Research Intern"],
+    ["", "Veta Investment Partners"],
+    ["Focus", "ML systems / RL / finance"],
+    ["Stack", "Python / PyTorch / SQL"],
+    ["", "FastAPI / Spark / PostgreSQL"],
+    ["Builds", "DQN sector rotation"],
+    ["", "PPO code optimization"],
+    ["", "MedSeg + LLaMA-2"]
+  ]
+}
